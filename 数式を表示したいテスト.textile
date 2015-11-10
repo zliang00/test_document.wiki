@@ -1,0 +1,20 @@
+# 数式を表示したいテスト
+
+## MathJax は呼べないのかしら
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
+$ \(ax^2 + bx + c = 0\) $
+
+ \(ax^2 + bx + c = 0\) 
+
+```math
+ \(ax^2 + bx + c = 0\) 
+```
+
+$$x = {-b \pm \sqrt{b^2-4ac} \over 2a}$$
+
+## google chart API はどうかしら
+
+
+<p><img src="http://chart.apis.google.com/chart?cht=tx&chl=\phi=\frac{1}{2}erfc\(\frac{z}{\sqrt[]{2Dt}}\)" />
+

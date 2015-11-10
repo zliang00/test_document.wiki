@@ -1,3 +1,0 @@
-<img src="http://chart.apis.google.com/chart?cht=tx&chl=\phi=\frac{1}{2}erfc\(\frac{z}{\sqrt[]{2Dt}}\)" />
-
-
