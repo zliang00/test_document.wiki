@@ -1,5 +1,9 @@
 <h2>数式を表示したいテスト</h2>
 
+Textile モードを使用すること
+Markdown では google chart API が表示できない
+（何かをエスケープすればいいのか？）
+
 <h3>＊ MathJax は呼べないのかしら</h3>
 
 <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
