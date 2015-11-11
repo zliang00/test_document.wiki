@@ -1,11 +1,13 @@
-# 数式を表示したいテスト
+<h2>数式を表示したいテスト</h2>
 
-## MathJax は呼べないのかしら
+<h3>＊ MathJax は呼べないのかしら</h3>
+
 <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
 
 $ \(ax^2 + bx + c = 0\) $
 
  \(ax^2 + bx + c = 0\) 
+
 
 ```math
  \(ax^2 + bx + c = 0\) 
@@ -13,8 +15,9 @@ $ \(ax^2 + bx + c = 0\) $
 
 $$x = {-b \pm \sqrt{b^2-4ac} \over 2a}$$
 
-## google chart API はどうかしら
+<h3>＊ google chart API はどうかしら</h3>
 
+<pre><code><p><img src="http://chart.apis.google.com/chart?cht=tx&chl=\phi=\frac{1}{2}erfc\(\frac{z}{\sqrt[]{2Dt}}\)" /></code></pre>
 
 <p><img src="http://chart.apis.google.com/chart?cht=tx&chl=\phi=\frac{1}{2}erfc\(\frac{z}{\sqrt[]{2Dt}}\)" />
 
