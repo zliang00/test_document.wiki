@@ -6,6 +6,7 @@ Markdown では google chart API が表示できない
 
 <h3>＊ MathJax は呼べないのかしら</h3>
 
+<code><script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script></code>
 <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
 
 $ \(ax^2 + bx + c = 0\) $
