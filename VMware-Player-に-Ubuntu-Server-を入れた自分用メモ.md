@@ -1,5 +1,3 @@
-# ＊ VMware Player に Ubuntu Server を入れたメモ
-
 ## ＊＊ 下ごしらえ
 ### ＊＊＊ OSイメージを入手
 ubuntu-12.04.2-server-amd64.iso とか
